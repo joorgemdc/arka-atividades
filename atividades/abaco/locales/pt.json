@@ -1,0 +1,23 @@
+{
+ "TutoPrev": "Anterior",
+ "TutoNext": "Próximo",
+ "TutoEnd": "Fim",
+ "TutoExplainTitle": "Ábaco",
+ "TutoExplainContent": "Bem-vindo ao Ábaco! Aqui você conhece jeitos antigos de contar, criados pelos romanos e pelos chineses",
+ "TutoAbacusTitle": "Tipo de ábaco",
+ "TutoAbacusContent": "Toque aqui para escolher o ábaco. Alguns contam decimais, outros frações, outros em base 2 — e você pode criar o seu",
+ "TutoCustomTitle": "Personalizar",
+ "TutoCustomContent": "Toque aqui para criar o seu ábaco: escolha quantas varetas, linhas e a base",
+ "TutoCopyTitle": "Copiar",
+ "TutoCopyContent": "Toque aqui para copiar o número",
+ "TutoClearTitle": "Zerar",
+ "TutoClearContent": "Toque aqui para voltar o ábaco para zero",
+ "TutoCanvasTitle": "Ábaco",
+ "TutoCanvasContent": "Este é o ábaco. Toque ou arraste as continhas para o meio para formar números",
+ "TutorialPrev": "Anterior",
+ "TutorialNext": "Próximo",
+ "stop-button.title": "Parar",
+ "fullscreen-button.title": "Tela cheia",
+ "help-button.title": "Ajuda",
+ "unfullscreen-button.title": "Sair da tela cheia"
+}
